@@ -89,6 +89,10 @@
         max-width: 30rem;
       }
       .site-note {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        text-underline-offset: 0.18em;
         font-family: "Archivo", system-ui, sans-serif;
         font-size: 0.78rem;
         font-weight: 600;
@@ -99,6 +103,9 @@
         padding: 0.4rem 0.8rem;
         white-space: nowrap;
       }
+
+      .family-code { display: block; max-width: 15rem; margin: 0 auto; }
+      .family-link { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 0.18em; }
 
       /* ---------- Post index ---------- */
       .post-index { padding: 1.75rem 0 0.25rem; }
@@ -302,7 +309,7 @@
           <a class="site-name" href="index.html">Nikolas Santosuosso</a>
           <p class="site-tag">Middle of three. One big sister, one little brother, and six days that changed all of us.</p>
         </div>
-        <span class="site-note">Three posts</span>
+        <a class="site-note" href="/isabella/">For my sister Isabella</a>
       </div>
     </header>
 
@@ -408,8 +415,8 @@
           <p>So here's my ask, and I'll keep it as simple as it actually is. The QR code below is mine — I gave it to Dennis myself. Scan it, and your gift goes to help Isabella. Give what you can. Can't give? Share her story with one person, and pray for her and for our parents. That's it. That's the post.</p>
 
           <div class="give">
-            <img src="assets/donation-qr.jpg" width="600" height="600" alt="QR code Nick gave Dennis — scan it to give to help Isabella." />
-            <p>Scan to give — it goes to Isabella.</p>
+            <a class="family-code" href="/isabella/#personal-gift" aria-label="Open the giving options for my sister Isabella"><img src="assets/donation-qr.jpg" width="600" height="600" alt="QR code Nick gave Dennis — scan it to give to help Isabella." /></a>
+            <p><a class="family-link" href="/isabella/#personal-gift">Scan or tap to help Isabella</a><br />Look for my name, Nick, in PayPal.</p>
           </div>
 
           <p>Her full story, written by Dennis, is here: <a href="https://dennisyu.com/isabella/">Isabella's page</a>.</p>
