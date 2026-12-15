@@ -308,83 +308,118 @@
         gap: 0.35rem 1.25rem;
         justify-content: space-between;
       }
+
+      /* ---------- Hero (IG-style) ---------- */
+      .hero-x { position: relative; min-height: 92svh; display: flex; flex-direction: column; justify-content: space-between; color: #fff; overflow: hidden; background: #171310; }
+      .hero-x .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: heroZoom 24s ease-in-out infinite alternate; }
+      @keyframes heroZoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+      @media (prefers-reduced-motion: reduce) { .hero-x .hero-bg { animation: none; } }
+      .hero-x::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,6,4,.38) 0%, rgba(10,6,4,0) 30%, rgba(10,6,4,0) 45%, rgba(10,6,4,.78) 100%); }
+      .hero-x .hero-top, .hero-x .hero-bottom { position: relative; z-index: 1; }
+      .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; max-width: 72rem; margin: 0 auto; width: 100%; }
+      .hero-id { display: flex; align-items: center; gap: .7rem; font-family: "Archivo", system-ui, sans-serif; }
+      .hero-id img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,.85); }
+      .hero-id .h-name { font-weight: 700; font-size: .98rem; line-height: 1.15; }
+      .hero-id .h-loc { font-size: .8rem; opacity: .85; }
+      .hero-pill { font-family: "Archivo", system-ui, sans-serif; font-size: .78rem; font-weight: 700; letter-spacing: .03em; color: #fff; background: rgba(179,64,30,.92); border-radius: 999px; padding: .55rem .95rem; text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px; }
+      .hero-bottom { max-width: 72rem; margin: 0 auto; width: 100%; padding: 0 1.25rem 2.2rem; }
+      .hero-name { font-family: "Archivo", system-ui, sans-serif; font-weight: 800; font-size: clamp(2.6rem, 9vw, 5.2rem); line-height: .95; letter-spacing: -.015em; margin: 0; text-transform: uppercase; }
+      .hero-quote { font-style: italic; font-size: clamp(1.15rem, 3.4vw, 1.5rem); margin: .9rem 0 0; max-width: 34rem; }
+      .hero-tag { font-family: "Archivo", system-ui, sans-serif; font-size: .95rem; opacity: .92; margin: .45rem 0 0; }
+      .hero-stats { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; font-family: "Archivo", system-ui, sans-serif; margin: 1.3rem 0 0; }
+      .hero-stats div { line-height: 1.2; }
+      .hero-stats b { display: block; font-size: 1.25rem; font-weight: 800; }
+      .hero-stats span { font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; opacity: .85; }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; font-family: "Archivo", system-ui, sans-serif; }
+      .hero-cta a { border-radius: 10px; padding: .7rem 1.15rem; font-weight: 700; font-size: .92rem; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+      .hero-cta .cta-main { background: #fff; color: #171310; }
+      .hero-cta .cta-alt { background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.45); }
+
+      /* ---------- Highlights + feed ---------- */
+      .highlights { display: flex; gap: 1rem; overflow-x: auto; padding: 1.2rem 1.25rem .4rem; max-width: 72rem; margin: 0 auto; scrollbar-width: none; }
+      .highlights::-webkit-scrollbar { display: none; }
+      .highlights a { text-decoration: none; color: var(--ink); text-align: center; font-family: "Archivo", system-ui, sans-serif; font-size: .74rem; font-weight: 600; flex: 0 0 auto; width: 74px; }
+      .highlights img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); padding: 2px; background: var(--bg); display: block; margin: 0 auto .35rem; }
+      .feed { max-width: 72rem; margin: 0 auto; padding: 1rem 1.25rem 0; }
+      .feed h2 { font-family: "Archivo", system-ui, sans-serif; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 .9rem; }
+      .feed-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+      .feed-card { text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg); display: block; }
+      .feed-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+      .feed-card .fc-body { padding: .85rem 1rem 1rem; }
+      .feed-card .fc-title { font-family: "Archivo", system-ui, sans-serif; font-weight: 700; font-size: 1rem; line-height: 1.3; }
+      .feed-card .fc-date { color: var(--ink-faint); font-family: "Archivo", system-ui, sans-serif; font-size: .8rem; margin-top: .3rem; }
     </style>
       <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Blog","name":"Nikolas Santosuosso — Blog","url":"https://nicksantosuosso.com/","author":{"@type":"Person","name":"Nikolas Santosuosso","url":"https://nicksantosuosso.com/"},"blogPost":[{"@type":"BlogPosting","headline":"Antigua at Street Level: The Town Between the Volcanoes","url":"https://nicksantosuosso.com/#antigua-at-street-level","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"4 AM, Headlamps On: The Sunrise Climb","url":"https://nicksantosuosso.com/#above-the-clouds","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"The Talk, the Lake, and the Pupusas","url":"https://nicksantosuosso.com/#the-talk-and-the-lake","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"For Lukas, Before He Ships","url":"https://nicksantosuosso.com/#for-lukas-before-he-ships","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"Dennis's AI Ran the Whole Trip. Here's What That Looked Like.","url":"https://nicksantosuosso.com/#the-ai-that-planned-this-trip","datePublished":"2026-12-14"}]}
     </script>
   </head>
   <body>
-    <header class="masthead">
-      <div class="wrap">
-        <div>
-          <a class="site-name" href="index.html">Nikolas Santosuosso</a>
-          <p class="site-tag">Middle of three. One big sister, one little brother, and six days that changed all of us.</p>
+    <header class="hero-x">
+      <img class="hero-bg" src="assets/hero-fuego-night.jpg" alt="Nikolas Santosuosso in a headlamp and purple balaclava behind his brother Lukas at night on Acatenango, with Volcán Fuego glowing red behind them." />
+      <div class="hero-top">
+        <div class="hero-id">
+          <img src="assets/hero-fuego-night.jpg" alt="" />
+          <div>
+            <div class="h-name">Nikolas Santosuosso</div>
+            <div class="h-loc">Acatenango, Guatemala</div>
+          </div>
         </div>
-        <a class="site-note" href="/isabella/">For my sister Isabella</a>
+        <a class="hero-pill" href="/isabella/">For my sister Isabella</a>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-name">Nikolas<br />Santosuosso</p>
+        <p class="hero-quote">Middle of three.</p>
+        <p class="hero-tag">One big sister, one little brother, and six days that changed all of us.</p>
+        <div class="hero-stats">
+          <div><b>8</b><span>Posts</span></div>
+          <div><b>2</b><span>Volcanoes</span></div>
+          <div><b>2</b><span>Countries</span></div>
+          <div><b>6</b><span>Days</span></div>
+        </div>
+        <div class="hero-cta">
+          <a class="cta-main" href="#feed">Read the stories</a>
+          <a class="cta-alt" href="#for-isabella">Start with Isabella's story</a>
+        </div>
       </div>
     </header>
 
+    <div class="highlights" aria-label="Highlights">
+      <a href="#the-volcano"><img src="assets/hero-fuego-night.jpg" alt="" />Fuego night</a>
+      <a href="#the-volcano"><img src="assets/lukas-trail-group.jpg" alt="" />The trail</a>
+      <a href="#the-volcano"><img src="assets/lukas-tent-p139.jpg" alt="" />Basecamp</a>
+      <a href="#antigua-at-street-level"><img src="assets/lukas-lasantorchas-lunch.jpg" alt="" />Antigua</a>
+      <a href="#antigua-at-street-level"><img src="assets/lukas-icecream-group.jpg" alt="" />Ice cream</a>
+      <a href="#el-salvador"><img src="assets/lukas-trail-group-horses.jpg" alt="" />El Salvador</a>
+    </div>
+
+    <section class="feed" id="feed" aria-label="The feed">
+      <h2>The feed</h2>
+      <div class="feed-grid">
+        <a class="feed-card" href="#for-isabella">
+          <img src="assets/lukas-trail-group.jpg" alt="The hiking group together on the Acatenango trail." />
+          <div class="fc-body"><div class="fc-title">My Sister Has Two Tumors. A Stranger on a Volcano Refused to Just Walk Past.</div><div class="fc-date">Post No. 1</div></div>
+        </a>
+        <a class="feed-card" href="#the-volcano">
+          <img src="assets/hero-fuego-night.jpg" alt="Nikolas in a headlamp and purple balaclava behind Lukas at night on Acatenango, Fuego glowing red behind them." />
+          <div class="fc-body"><div class="fc-title">We Slept on One Volcano and Watched Another One Erupt All Night</div><div class="fc-date">Post No. 2</div></div>
+        </a>
+        <a class="feed-card" href="#el-salvador">
+          <img src="assets/lukas-lasantorchas-lunch.jpg" alt="The long lunch table at Las Antorchas in Antigua, loaded with tomahawk steak boards." />
+          <div class="fc-body"><div class="fc-title">After the Volcano: Ruins, a Waterfall That Runs Hot, and My First Surf Lesson</div><div class="fc-date">Post No. 3</div></div>
+        </a>
+      </div>
+    </section>
+
     <main class="wrap">
-      <nav class="post-index" aria-label="Posts">
-        <h2>Posts</h2>
+      <nav class="post-index" aria-label="All posts">
+        <h2>All posts</h2>
         <ol>
-          <li><a href="https://lukassantosuosso.com/#we-climbed-one-volcano">My brother Lukas told our story: the volcano, the shoes, and our sister Isabella</a><span class="idx-date">December 2026</span></li>
-          <li>
-            <a href="#for-isabella">
-              <span class="index-no">No. 1</span>
-              <span class="index-title">My Sister Has Two Tumors. A Stranger on a Volcano Refused to Just Walk Past.</span>
-              <span class="index-desc">The important one. Read this first — it's about Isabella.</span>
-            </a>
-          </li>
-          <li>
-            <a href="#the-volcano">
-              <span class="index-no">No. 2</span>
-              <span class="index-title">We Slept on One Volcano and Watched Another One Erupt All Night</span>
-              <span class="index-desc">A 4 AM climb in the cold, an erupting volcano, and a sunrise above the clouds.</span>
-            </a>
-          </li>
-          <li>
-            <a href="#el-salvador">
-              <span class="index-no">No. 3</span>
-              <span class="index-title">After the Volcano: Ruins, a Waterfall That Runs Hot, and My First Surf Lesson</span>
-              <span class="index-desc">Antigua steaks, Maya ruins, a hot waterfall, and one surfboard. The mountain was only day one.</span>
-            </a>
-          </li>
-                  <li>
-            <a href="#antigua-at-street-level">
-              <span class="index-no">No. 4</span>
-              <span class="index-title">Antigua at Street Level: The Town Between the Volcanoes</span>
-              <span class="index-desc">Cobblestones, a sunset hill, steak boards, and ice cream — the town days that held the trip together.</span>
-            </a>
-          </li>
-          <li>
-            <a href="#above-the-clouds">
-              <span class="index-no">No. 5</span>
-              <span class="index-title">4 AM, Headlamps On: The Sunrise Climb</span>
-              <span class="index-desc">The summit push in the dark, sunrise above a sea of clouds, and the shelter where strangers finished becoming a crew.</span>
-            </a>
-          </li>
-          <li>
-            <a href="#the-talk-and-the-lake">
-              <span class="index-no">No. 6</span>
-              <span class="index-title">The Talk, the Lake, and the Pupusas</span>
-              <span class="index-desc">A late-night conversation in Santa Ana that changed the trip — and a crater lake the next morning.</span>
-            </a>
-          </li>
-          <li>
-            <a href="#for-lukas-before-he-ships">
-              <span class="index-no">No. 7</span>
-              <span class="index-title">For Lukas, Before He Ships</span>
-              <span class="index-desc">My little brother leaves for Army basic training on December 27. This is the sendoff.</span>
-            </a>
-          </li>
-          <li>
-            <a href="#the-ai-that-planned-this-trip">
-              <span class="index-no">No. 8</span>
-              <span class="index-title">Dennis's AI Ran the Whole Trip. Here's What That Looked Like.</span>
-              <span class="index-desc">Happy — Dennis's AI agent — rerouted the flights, wrote the guide, sorted the photos, and built this site. From the older brother's seat.</span>
-            </a>
-          </li>
+          <li><a href="https://dennisyu.com/lukas-santosuosso/">My brother Lukas told our story on Dennis Yu's blog</a><span class="idx-date">December 2026</span></li>
+          <li><a href="#antigua-at-street-level">Antigua at Street Level: The Town Between the Volcanoes</a><span class="idx-date">No. 4</span></li>
+          <li><a href="#above-the-clouds">4 AM, Headlamps On: The Sunrise Climb</a><span class="idx-date">No. 5</span></li>
+          <li><a href="#the-talk-and-the-lake">The Talk, the Lake, and the Pupusas</a><span class="idx-date">No. 6</span></li>
+          <li><a href="#for-lukas-before-he-ships">For Lukas, Before He Ships</a><span class="idx-date">No. 7</span></li>
+          <li><a href="#the-ai-that-planned-this-trip">Dennis's AI Ran the Whole Trip. Here's What That Looked Like.</a><span class="idx-date">No. 8</span></li>
         </ol>
       </nav>
 
@@ -1146,7 +1181,7 @@
             <figcaption>Me, on camera, about my brother. I watched him keep walking when it got rough, and I knew I wanted to be there to celebrate with him.</figcaption>
           </figure>
 
-          <p>While he's gone, the home front is mine: our parents, Isabella, and keeping <a href="/isabella/">her page</a> and this family's campaign moving. That's the deal. He goes and becomes a soldier; I hold the line here; and when he's back, the three of us — and Dennis, who's family now whether he applied for the job or not — have more mountains on the list. Dennis wrote about Lukas on his own site, <a href="https://dennisyu.com/isabella/">here</a>, and Lukas's own goodbye-for-now is <a href="https://lukassantosuosso.com/#i-ship-out-december-27">on his blog</a>.</p>
+          <p>While he's gone, the home front is mine: our parents, Isabella, and keeping <a href="/isabella/">her page</a> and this family's campaign moving. That's the deal. He goes and becomes a soldier; I hold the line here; and when he's back, the three of us — and Dennis, who's family now whether he applied for the job or not — have more mountains on the list. Dennis wrote about Lukas on his own site, <a href="https://dennisyu.com/people/lukas-santosuosso/">here</a>, and Lukas's own goodbye-for-now is <a href="https://lukassantosuosso.com/#i-ship-out-december-27">on his blog</a>.</p>
 
           <figure class="story">
             <img src="assets/lukas-sunset-portrait.jpg" width="1200" height="1600" loading="lazy" alt="My brother Lukas on the Acatenango trail at sunset, holding trekking poles, our hiking group behind him and clouds glowing below." />
